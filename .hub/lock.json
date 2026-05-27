@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "installed": {
+    "using-superpowers": {
+      "source": "clawhub",
+      "identifier": "using-superpowers",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:5a759912c08d43fd",
+      "install_path": "using-superpowers",
+      "files": [
+        "SKILL.md",
+        "_meta.json"
+      ],
+      "metadata": {},
+      "installed_at": "2026-04-23T03:31:03.339798+00:00",
+      "updated_at": "2026-04-23T03:31:03.339802+00:00"
+    },
+    "ppt-master": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/hugohe3/ppt-master/ppt-master",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:b89b49b4bd227117",
+      "install_path": "ppt-master",
+      "files": [
+        "SKILL.md",
+        "references/executor-consultant-top.md",
+        "references/executor-general.md",
+        "templates/charts/area_chart.svg",
+        "templates/charts/chevron_process.svg",
+        "templates/charts/client_server_flow.svg",
+        "templates/charts/cycle_diagram.svg",
+        "templates/charts/donut_chart.svg",
+        "templates/charts/hub_spoke.svg",
+        "templates/charts/line_chart.svg",
+        "templates/charts/matrix_2x2.svg",
+        "templates/charts/mind_map.svg",
+        "templates/charts/numbered_steps.svg",
+        "templates/charts/pipeline_with_stages.svg",
+        "templates/charts/porter_five_forces.svg"
+      ],
+      "metadata": {
+        "detail_url": "https://skills.sh/hugohe3/ppt-master/ppt-master",
+        "repo_url": "https://github.com/hugohe3/ppt-master",
+        "weekly_installs": "404",
+        "install_command": "npx skills add https://github.com/hugohe3/ppt-master --skill ppt-master",
+        "security_audits": {
+          "agent-trust-hub": "Warn",
+          "socket": "Pass",
+          "snyk": "Warn"
+        }
+      },
+      "installed_at": "2026-04-24T03:22:32.684366+00:00",
+      "updated_at": "2026-04-24T03:22:32.684373+00:00"
+    }
+  }
+}

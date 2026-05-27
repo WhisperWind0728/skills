@@ -1,0 +1,13 @@
+{
+  "source": "github",
+  "repo": "op7418/guizang-ppt-skill",
+  "repo_url": "https://github.com/op7418/guizang-ppt-skill",
+  "branch": "main",
+  "commit": "f07de0060921bdd55d4dfd9dad3f2481a42a5719",
+  "skill_path_in_repo": ".",
+  "remote_skill_path": "SKILL.md",
+  "remote_blob_sha": "cc2b3324c96de99e939481aa021321dd0a2b6c1e",
+  "remote_skill_sha256": "e34f087fe6b305a1eeef3c0e55f86a76c51d05f4b9e70a56fcba13fe995d4e7e",
+  "updated_at_utc": "2026-05-15T04:09:01.645037+00:00",
+  "installed_by": "Hermes Agent update workflow"
+}

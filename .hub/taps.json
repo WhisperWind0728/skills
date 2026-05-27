@@ -1,0 +1,20 @@
+{
+  "taps": [
+    {
+      "repo": "github.com/obra/superpowers",
+      "path": "skills/"
+    },
+    {
+      "repo": "obra/superpowers",
+      "path": "skills/"
+    },
+    {
+      "repo": "hugohe3/ppt-master",
+      "path": "skills/"
+    },
+    {
+      "repo": "op7418/guizang-ppt-skill",
+      "path": "skills/"
+    }
+  ]
+}

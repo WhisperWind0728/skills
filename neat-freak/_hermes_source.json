@@ -1,0 +1,13 @@
+{
+  "source": "github",
+  "repo": "KKKKhazix/khazix-skills",
+  "repo_url": "https://github.com/KKKKhazix/khazix-skills",
+  "branch": "main",
+  "commit": "bab178311a65f93ffd073e4fdebc9911eae35791",
+  "skill_path_in_repo": "neat-freak",
+  "remote_skill_path": "neat-freak/SKILL.md",
+  "remote_blob_sha": "054c4b8073eeaade556c8c7abe8a6d054c824b14",
+  "remote_skill_sha256": "dfa7ba124e896ae16d8cec21071fbeb10841f2d1b497a46c85c6bed6fc89bbf5",
+  "updated_at_utc": "2026-05-15T04:09:08.850257+00:00",
+  "installed_by": "Hermes Agent update workflow"
+}
